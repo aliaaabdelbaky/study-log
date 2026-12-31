@@ -1,2 +1,6 @@
 log.json
+log.tmp
+log.broken-*.json
+study.log
+.pytest_cache/
 __pycache__/
